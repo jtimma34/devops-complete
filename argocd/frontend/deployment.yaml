@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: 503586030224.dkr.ecr.us-east-1.amazonaws.com/frontend:latest
+          image: 503586030224.dkr.ecr.us-east-1.amazonaws.com/frontend:e721ce5e0f178905e3441c1a2dbf75d0c153b82d
           ports:
             - name: http
               containerPort: 5173
