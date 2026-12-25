@@ -10,7 +10,6 @@ on:
       - 'README.md'
       - '.github/workflows/backend.yaml'
       - 'images/**'
-      - 'argocd/**'
   pull_request:
     branches:
       - dev
