@@ -125,7 +125,7 @@ jobs:
   #     uses: actions/checkout@v4
   #     with:
   #       token: ${{ secrets.GIT_TOKEN }}
-
+ 
   #   - name: Update tag in Deploy File
   #     run: |
   #       sed -i 's|image: 069857851439.dkr.ecr.us-east-1.amazonaws.com/frontend:.*|image: 069857851439.dkr.ecr.us-east-1.amazonaws.com/frontend:${{ github.sha }}|' argocd/frontend/deployment.yaml
