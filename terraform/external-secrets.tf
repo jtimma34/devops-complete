@@ -5,6 +5,6 @@ resource "helm_release" "external_secret" {
   chart            = "external-secrets"
   namespace        = "external-secrets"
   create_namespace = true
-  version          = "0.9.19"
+  version          = "2.15.0"
 
 }

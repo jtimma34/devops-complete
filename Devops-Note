@@ -1,0 +1,4 @@
+GITOPS
+
+Tool: ArgoCD - ArgoCD is used to speed up or automate deployment of images or artifacts.
+It is a native tool for container orchestration/Deployment.
