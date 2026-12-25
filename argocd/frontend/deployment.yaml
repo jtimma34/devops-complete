@@ -14,7 +14,11 @@ spec:
     spec:
       containers:
         - name: frontend
+<<<<<<< HEAD
           image: 503586030224.dkr.ecr.us-east-1.amazonaws.com/frontend:be3fb5d6f2ba1f039ead78e01b354520eee8b09e
+=======
+          image: 503586030224.dkr.ecr.us-east-1.amazonaws.com/frontend:5b07d55f6a9802b2d53cf83fd9b5ed768b9a8c45
+>>>>>>> 56c5ffd (update frontend deployment and Terraform configuration)
           ports:
             - name: http
               containerPort: 5173
